@@ -5,42 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Inturi University</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
 <style>
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:'Segoe UI',sans-serif;
+    font-family:'Poppins',sans-serif;
 }
 
 body{
-    background:#f4f7fc;
+    background:#f5f7fa;
     color:#333;
 }
 
 header{
-    background:linear-gradient(135deg,#003366,#0059b3);
+    background:#0a2540;
     color:white;
-    padding:20px 80px;
+    padding:20px 8%;
     display:flex;
     justify-content:space-between;
     align-items:center;
+    position:sticky;
+    top:0;
+    z-index:100;
 }
 
 .logo{
-    font-size:2rem;
-    font-weight:bold;
+    font-size:28px;
+    font-weight:700;
 }
 
 nav a{
     color:white;
     text-decoration:none;
     margin-left:25px;
-    font-weight:500;
-}
-
-.hero{
-    height:90vh;
-    background:linear-gradient(rgba(0,0,0,0.5),
-    rgba(0,0,0,0.5)),
-    url('https://images.unsplash.com/photo-1562774053-701939374585?
+    transition
