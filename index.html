@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -41,4 +42,249 @@ nav a{
     color:white;
     text-decoration:none;
     margin-left:25px;
-    transition
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#4db8ff;
+}
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.6),
+    rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1562774053-701939374585?w=1600");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:800px;
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:14px 35px;
+    background:#0077ff;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0056cc;
+}
+
+.section{
+    padding:80px 10%;
+}
+
+.section-title{
+    font-size:40px;
+    text-align:center;
+    margin-bottom:50px;
+    color:#0a2540;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0077ff;
+    margin-bottom:15px;
+}
+
+.stats{
+    background:#0a2540;
+    color:white;
+    padding:70px 10%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.stat h2{
+    color:#4db8ff;
+    font-size:50px;
+}
+
+.stat p{
+    margin-top:10px;
+}
+
+footer{
+    background:#061523;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+.hero h1{
+    font-size:38px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎓 Inturi University</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to Inturi University</h1>
+    <p>
+        Shaping Future Leaders Through Excellence in Education,
+        Innovation, Research and Technology.
+    </p>
+    <a href="#" class="btn">Apply Now</a>
+</section>
+
+<section class="section" id="courses">
+    <h2 class="section-title">Popular Programs</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>💻 Computer Science</h3>
+            <p>
+                Learn AI, Cloud Computing, Data Science,
+                Cyber Security and Software Development.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⚙ Engineering</h3>
+            <p>
+                Industry-focused engineering programs with
+                modern laboratories and practical learning.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📈 Business Administration</h3>
+            <p>
+                Build leadership, communication and entrepreneurship
+                skills for the global market.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="stats">
+
+    <div class="stat">
+        <h2>10K+</h2>
+        <p>Students</p>
+    </div>
+
+    <div class="stat">
+        <h2>500+</h2>
+        <p>Faculty</p>
+    </div>
+
+    <div class="stat">
+        <h2>50+</h2>
+        <p>Programs</p>
+    </div>
+
+    <div class="stat">
+        <h2>95%</h2>
+        <p>Placement Rate</p>
+    </div>
+
+</section>
+
+<section class="section" id="about">
+    <h2 class="section-title">Why Inturi University?</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🌍 Global Learning</h3>
+            <p>
+                International exposure, exchange programs and
+                industry partnerships.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🏆 Excellence</h3>
+            <p>
+                World-class faculty dedicated to academic success
+                and innovation.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Career Growth</h3>
+            <p>
+                Placement support, internships and career
+                development opportunities.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contact">
+    <h3>Inturi University</h3>
+    <p>Excellence • Innovation • Leadership</p>
+    <br>
+    <p>Email: info@inturiuniversity.edu</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>© 2026 Inturi University. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
